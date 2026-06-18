@@ -1,6 +1,6 @@
-# Ml Monitoring Stack
+# ML Monitoring Stack
 
-ML model monitoring: data drift, prediction drift, performance tracking.
+ML model monitoring: data drift, prediction drift, performance tracking with alerts.
 
 ## Monitors
 - Data drift (PSI, KS test, Chi-squared)
@@ -8,10 +8,9 @@ ML model monitoring: data drift, prediction drift, performance tracking.
 - Prediction distribution shift
 - Feature importance changes
 
-## Dashboards
-- Grafana pre-built dashboards
+## Integrations
+- Grafana dashboards (pre-built)
 - Prometheus metrics export
-- Alert rules for degradation
+- Custom alert rules
 
-## License
-MIT
+## License: MIT
